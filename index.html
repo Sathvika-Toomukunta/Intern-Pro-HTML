@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- SEO Meta Tags -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal Portfolio Website of Sathvika - Web Developer and Designer">
+  <meta name="keywords" content="Portfolio, Web Developer, HTML5, Accessibility, Projects">
+  <meta name="author" content="Sathvika">
+
+  <title>Sathvika Portfolio</title>
+   <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- Header Section -->
+  <header>
+    <nav aria-label="Main Navigation">
+      <h1>Sathvika</h1>
+
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+
+    <!-- Home Section -->
+    <section id="home" aria-labelledby="home-heading">
+      <h2 id="home-heading">Welcome to My Portfolio</h2>
+
+
+
+      <p>
+        I am <strong>T. Sathvika Reddy</strong>, currently pursuing a 
+  <strong>B.Tech in Computer Science and Engineering</strong> at 
+  <strong>Vardhaman College of Engineering</strong>.  
+  With a strong foundation in web development and modern technologies, 
+  I am passionate about building responsive, accessible, and user‑friendly 
+  applications. My academic journey has equipped me with skills in 
+  <em>HTML, CSS, JavaScript, React, and database management</em>, 
+  and I am eager to apply these in real‑world projects while continuously 
+  expanding my expertise in software engineering.
+      </p>
+
+      <a href="#projects">View My Projects</a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" aria-labelledby="about-heading">
+      <h2 id="about-heading">About Me</h2>
+      >
+
+      <article>
+        <h3>Professional Bio</h3>
+
+        <p>
+          I am a web development student interested in frontend
+          technologies, accessibility, and modern UI design.Even more im interested in designing animation.
+        </p>
+      </article>
+
+      <article>
+        <h3>Skills</h3>
+
+        <ul>
+            <li> C</li> 
+            <li> Python(Intermediate)</li>
+            <li> Java(Basic)</li>  
+          <li>HTML5</li>
+          <li>CSS3</li>
+          <li>JavaScript</li>
+          <li>React</li>
+          <li>Accessibility (WCAG)</li>
+        </ul>
+      </article>
+
+      <article>
+        <h3>Education</h3>
+
+        <p>B.Tech in Computer Science</p>
+      </article>
+    </section>
+
+    <!-- Portfolio Projects Section -->
+    <section id="projects" aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Projects</h2>
+
+      <!-- Project 1 -->
+      <article>
+        <h3>Portfolio Website</h3>
+
+        <p>
+          A fully responsive and accessible personal portfolio website.
+        </p>
+
+        <p><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
+
+        <a href="https://github.com/" target="_blank" rel="noopener">
+          GitHub Repository
+        </a>
+      </article>
+      <article>
+        <h3>Grade Analysis</h3>
+
+        <p>
+          Grade Analysis based upon the Student Performances
+        </p>
+
+        <p><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
+
+        <a href=" https://sathvika-toomukunta.github.io/Grade-Analysis/">
+          GitHub Repository
+        </a>
+      </article>
+      <article>
+        <h3>ZipFile conversion</h3>
+
+        <p>
+          Coverting any file into the zip file 
+        </p>
+
+        <p><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
+
+        <a href=" https://sathvika-toomukunta.github.io/zip-conversion/">
+          GitHub Repository
+        </a>
+      </article>
+
+
+      <!-- Project 2 -->
+      <article>
+        <h3>Chatboat</h3>
+
+
+        <p>
+          I implemented my first chatboat on Zoo park guidance based on the web development knowledge.
+        </p>
+
+        <p><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
+
+        <a href="https://sathvika-toomukunta.github.io/chatboat/">
+          GitHub Repository
+        </a>
+      </article>
+    </section>
+
+    <!-- Resume Section -->
+    <section id="resume" aria-labelledby="resume-heading">
+      <h2 id="resume-heading">Resume</h2>
+
+      <article>
+        <h3>Career Highlights</h3>
+
+        <ul>
+        <li >I have done numourous hackathons</li>
+        <li> Web Development Backend </li>
+          <li>Built responsive web applications</li>
+          <li>Completed frontend development projects</li>
+          <li>Learning advanced JavaScript concepts</li>
+
+        </ul>
+      </article>
+
+      <a href="resume.pdf" download>
+        Download My Resume (PDF)
+      </a>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" aria-labelledby="blog-heading">
+      <h2 id="blog-heading">Blog Articles</h2>
+
+      <article>
+        <h3>Why Accessibility Matters</h3>
+
+        <p>
+          Accessibility helps create websites usable for everyone,
+          including people with disabilities.
+        </p>
+
+        <a href="#">Read More</a>
+      </article>
+
+      <article>
+        <h3>Understanding Semantic HTML</h3>
+
+        <p>
+          Semantic HTML improves SEO, readability, and accessibility.
+        </p>
+
+        <a href="#">Read More</a>
+      </article>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact Me</h2>
+
+      <!-- Accessible Contact Form -->
+      <form aria-label="Contact Form">
+
+        <div>
+          <label for="name">Name</label>
+          <input 
+            type="text" 
+            id="name" 
+            name="name" 
+            required
+          >
+        </div>
+
+        <div>
+          <label for="email">Email</label>
+          <input 
+            type="email" 
+            id="email" 
+            name="email" 
+            required
+          >
+        </div>
+
+        <div>
+          <label for="message">Message</label>
+          <textarea 
+            id="message" 
+            name="message"
+            rows="5"
+            required
+          ></textarea>
+        </div>
+
+        <button type="submit">Send Message</button>
+      </form>
+
+      <!-- Social Links -->
+      <aside>
+        <h3>Connect With Me</h3>
+
+        <ul>
+          <li>
+            <a 
+              href="mailto:sathvikatoomukunta1@example.com"
+              aria-label="Send Email to Sathvika"
+            >
+              Email
+            </a>
+          </li>
+
+          <li>
+            <a 
+              href="https://www.linkedin.com/feed/"
+              target="_blank"
+              rel="noopener"
+              aria-label="Visit LinkedIn Profile"
+            >
+              LinkedIn
+            </a>
+          </li>
+
+          <li>
+            <a 
+              href="https://github.com"
+              target="_blank"
+              rel="noopener"
+              aria-label="Visit GitHub Profile"
+            >
+              GitHub
+            </a>
+          </li>
+        </ul>
+      </aside>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Sathvika. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
